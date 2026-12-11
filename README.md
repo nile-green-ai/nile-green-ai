@@ -358,8 +358,4 @@ Open to: Freelance Python & AI Systems Builds · Research Collaboration · Enter
 ║                                                                  ║
 ╚══════════════════════════════════════════════════════════════════╝
 
-Nile Green · ORCID 0009-0007-3629-6404 · @Permamind · Updated Dec 2026
-
-### One Quick File Check
-* **`./nile_green_identity.svg`:** Since that image sits right under **Who I Am** (`alt="Nile Green — Identity, Story, and One Year of Work"`), open that SVG file in a text editor and check if it also contains the text `"Ex-felon"` or `"two-time felon"` inside its `<text>` tags—if it does, you can edit that string directly inside the SVG file too so nothing slips through[span_3](start_span)[span_3](end_span).
-
+Nile Green · ORCID 0009-0007-3629-6404 · @Permamind · Updated Dec 
