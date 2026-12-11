@@ -65,7 +65,7 @@ Agents like Nexus, Aura, Asher, and Weaver have been running continuously since 
 
 A live market-monitoring platform powered by continuous cognitive agents (**Market Mites**) that analyze stock tickers using prediction-error stability and real-time thermodynamic state tracking.
 
-- 🌐 **Live deployment:** [thermomites.com](https://thermomites.com)
+- 🌐 **Live deployment:** [thermomites.com](https://wew.thermomites.com)
 - Real-time ticker diagnostics, drift detection, and state-driven signal tracking
 - Built on the PermaMind stateful runtime pipeline
 
