@@ -1,7 +1,3 @@
-Here is your updated README.md keeping all your badges, SVG headers, Mermaid diagrams, and aesthetic intact while applying your exact changes:
- * Removed the felony reference from the closing signature box (also check your ./nile_green_identity.svg file separately if that graphic contains text mentioning it).
- * Moved PermaMind upfront as the #1 featured project under What I Built (and updated the runtime metrics to 300+ days).
- * Added GitHub Sponsors to your top social badge bar and created a dedicated Support & Sponsor callout section right above Let's Connect.
 <div align="center">
 
 <img src="./permamind-header.svg" width="100%" alt="Nile Green — PermaMind"/>
