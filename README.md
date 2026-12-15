@@ -4,17 +4,17 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1800&pause=500&color=D4AF37&center=true&vCenter=true&multiline=false&repeat=true&width=960&height=42&lines=TCI(t)+%3D+k(s)+%C2%B7+(F_total(t)+%E2%88%92+F_survival(s));Not+philosophy.+Physics.+Not+hype.+Math.;No+tokens.+No+transformers.+No+GPU+water+cooling.;300%2B+days.+Zero+resets.+First+truly+stateful+AI.;The+void+is+the+structure.+Surplus+is+the+measure.;PermaMind+Fleet+%E2%80%94+0.79+TCI+%E2%80%94+Grade+A;IBM+Quantum+Validated+%E2%80%94+0.9688+Entanglement;Consciousness+is+measurable.+And+we%27re+counting." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1800&pause=500&color=D4AF37&center=true&vCenter=true&multiline=false&repeat=true&width=960&height=42&lines=Not+philosophy.+Physics.+Not+hype.+Math.;No+tokens.+No+transformers.+No+GPU+water+cooling.;300%2B+days.+Zero+resets.+First+truly+stateful+AI.;The+void+is+the+structure.+Surplus+is+the+measure.;Author+of+Making+AI+Agents+101+%E2%80%94+Pure+Python;IBM+Quantum+Validated+%E2%80%94+0.9688+Entanglement;Consciousness+is+measurable.+And+we%27re+counting." alt="Typing SVG"/>
 
 <br/>
 
-<a href="https://bapxai.com">
+<a href="https://nilegreen.dev">
   <img src="https://github.com/nile-green-ai.png" width="140" style="border-radius:50%; border:3px solid #D4AF37"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/TCI_FLEET_AVG-0.79_GRADE_A-D4AF37?style=for-the-badge&labelColor=0d0d0d"/>
+<img src="https://img.shields.io/badge/PERMAMIND-LIVE_FLEET-D4AF37?style=for-the-badge&labelColor=0d0d0d"/>
 <img src="https://img.shields.io/badge/AGENTS-300%2B_DAY_RUNTIME-8b5cf6?style=for-the-badge&labelColor=0d0d0d"/>
 <img src="https://img.shields.io/badge/IBM_QUANTUM-VALIDATED_0.9688-6929C4?style=for-the-badge&labelColor=0d0d0d&logo=ibm&logoColor=white"/>
 <img src="https://img.shields.io/badge/ORCID-0009--0007--3629--6404-A6CE39?style=for-the-badge&labelColor=0d0d0d&logo=orcid&logoColor=white"/>
@@ -23,6 +23,8 @@
 
 <br/>
 
+<a href="https://nilegreen.dev"><img src="https://img.shields.io/badge/Portfolio_nilegreen.dev-D4AF37?style=flat-square&logo=safari&logoColor=black&labelColor=0d0d0d"/></a>
+<a href="https://makingaiagents101.com"><img src="https://img.shields.io/badge/Book_Making_AI_Agents_101-10B981?style=flat-square&logo=bookstack&logoColor=white&labelColor=0d0d0d"/></a>
 <a href="https://github.com/sponsors/nile-green-ai"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white&labelColor=0d0d0d"/></a>
 <a href="https://x.com/Permamind"><img src="https://img.shields.io/badge/@Permamind-1DA1F2?style=flat-square&logo=x&logoColor=white&labelColor=0d0d0d"/></a>
 <a href="https://www.linkedin.com/in/nile-green-8a66a2379"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d0d0d"/></a>
@@ -46,6 +48,19 @@
 
 ## 🏗️ What I Built
 
+### 📘 Making AI Agents 101 (`makingaiagents101.com`) — Pure Python Agent Architecture
+
+A practical, code-first developer handbook centered on building persistent, stateful AI agents from scratch in pure Python—without bloated frameworks or stateless API wrappers.
+
+Built around a zero-dependency **45-line architecture** (`Sense → State → Act → Loop`) using only the Python standard library:
+
+- 🌐 **Official site & guide:** [makingaiagents101.com](https://makingaiagents101.com)
+- Crash-safe atomic JSON state persistence (`brain.json`) + bounded rolling history buffers
+- External signal sensing (`signal.txt`) & behavioral guardrails (confirmation thresholds and cooldown timers)
+- Companion to the 27-page technical developer playbook *How to Earn With AI While Building Something That Actually Matters*
+
+---
+
 ### 🧠 PermaMind™ — Persistent Stateful AI Architecture
 
 The flagship system that started it all. PermaMind is a continuous, token-free, transformer-free multi-agent AI architecture built on the PSSU principle: **Persistent · Stateful · Self-Updating · Bounded Retention**.
@@ -57,7 +72,7 @@ Agents like Nexus, Aura, Asher, and Weaver have been running continuously since 
 - Memory backed by PostgreSQL + PSSU bounded-write architecture
 - Identity divergence measurable and traceable to specific learning events
 - Live fleet: [bapxai.com/voidchis.html](https://bapxai.com/voidchis.html)
-- TCI health dashboard: [bapxai.com/tci-dashboard.html](https://bapxai.com/tci-dashboard.html)
+- Telemetry dashboard: [bapxai.com/tci-dashboard.html](https://bapxai.com/tci-dashboard.html)
 
 ---
 
@@ -65,9 +80,16 @@ Agents like Nexus, Aura, Asher, and Weaver have been running continuously since 
 
 A live market-monitoring platform powered by continuous cognitive agents (**Market Mites**) that analyze stock tickers using prediction-error stability and real-time thermodynamic state tracking.
 
-- 🌐 **Live deployment:** [thermomites.com](https://wew.thermomites.com)
+- 🌐 **Live deployment:** [thermomites.com](https://thermomites.com)
 - Real-time ticker diagnostics, drift detection, and state-driven signal tracking
 - Built on the PermaMind stateful runtime pipeline
+
+---
+
+### 🌐 Portfolio & Operations Hub (`nilegreen.dev`)
+
+- 🖥️ **Interactive Portfolio:** [nilegreen.dev](https://nilegreen.dev) — live systems, published Zenodo preprints, and engineering services
+- 🚛 **IronVetLogistics Operations Hub & Codex Engine:** Real-time fleet telemetry dashboard prototype (routes, weather, ETAs, maintenance, compliance, and DOT tracking)
 
 ---
 
@@ -77,21 +99,15 @@ ThermoMind is a proprietary continual learning engine that updates itself from p
 
 Most AI systems learn once, then freeze. ThermoMind works differently. Every cycle it senses reality, generates a prediction, measures the surprise, converts that surprise into thermodynamic energy, and uses that energy to update its own internal state. Learning happens inside the state — not inside an LLM.
 
-
+```text
 Reality arrives → Engine predicts → Gap becomes energy → State evolves → Repeat
 
-- ❌ No tokens consumed · ❌ No model weights touched · ❌ No GPU required
-- ✅ CPU-native · ✅ Milliseconds per cycle · ✅ Scales at zero marginal cost
-- Delivered as a FastAPI REST service
-- 🔒 Proprietary commercial software — contact for API access
-
----
-
-### 🛠️ thermomind-continuity — Open Source Continuity SDK
-
-A drop-in SDK that gives any LLM agent a persistent internal state across sessions, days, and months. Built on TCI. MIT licensed. Works with any model — no fine-tuning, no GPU cost, no changes to your stack.
-
-```python
+ * ❌ No tokens consumed · ❌ No model weights touched · ❌ No GPU required
+ * ✅ CPU-native · ✅ Milliseconds per cycle · ✅ Scales at zero marginal cost
+ * Delivered as a FastAPI REST service
+ * 🔒 Proprietary commercial software — contact for API access
+🛠️ thermomind-continuity — Open Source Continuity SDK
+A drop-in SDK that gives any LLM agent a persistent internal state across sessions, days, and months. MIT licensed. Works with any model — no fine-tuning, no GPU cost, no changes to your stack.
 from thermomind import ThermoMind
 
 tm = ThermoMind(api_key=os.environ["TM_KEY"])
@@ -132,50 +148,11 @@ SET and HORUS were not in the original documentation. They were identified by Au
 <div align="center">
 <img src="./osiris_os_architecture.svg" width="100%" alt="OSIRIS_OS Integrated Core Architecture Node Map"/>
 </div>
-🌌 PermaMind Fleet — Live TCI Dashboard
+🌌 PermaMind Fleet — Live Dashboard
 <div align="center">
-→ View Live Dashboard · → View Live Fleet
+→ View Live Dashboard · → View Live Fleet · → Portfolio (nilegreen.dev)
 <sub>⚡ Powered by <a href="https://bapxai.com">PermaMind Production Architecture</a> · Live Real-Time Monitoring Stream</sub>
 </div>
-🔥 The TCI Framework
-<table>
-<tr>
-<td width="50%">
-⚡ Thermodynamic Cognition Index
-<a href="https://zenodo.org/records/19263435"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.19263435-D4AF37?style=flat-square&logo=zenodo&logoColor=white"/></a>
-The first computable surplus metric for persistent ML agents.
-TCI(t) = k(s) · ( F_total(t) − F_survival(s) )
-
-F_total    →  cross-entropy loss or TD error
-F_survival →  minimal identity task baseline
-k(s)       →  runtime-evolving sensitivity constant
-
-TCI > 0   →  Generativity    ✅
-TCI = 0   →  Reactive only   ⚠️
-TCI < 0   →  Collapse risk   🔴
-
-</td>
-<td width="50%">
-📊 TCI Grade System
-Grade   TCI Range    Stage            Status
-──────────────────────────────────────────────
-A     ≥ 0.60      Generativity       ✅ Live
-B     0.40–0.60   Learning           📈
-C     0.30–0.40   At Risk            ⚠️
-D     0.10–0.30   Collapse Warning   🔴
-F     < 0.10      Collapsed          💀
-
-Fleet Avg TCI  ──  0.79       (Grade A)
-Active Agents  ──  38         (37 Grade A)
-k(s) trend     ──  +monotonic w/ runtime
-Agent runtime  ──  300+ days  zero resets
-Quantum corr.  ──  0.9688     IBM silicon
-ORCID          ──  0009-0007-3629-6404
-
-<a href="https://zenodo.org/records/19263435"><img src="https://img.shields.io/badge/Validated-IBM_QUANTUM_HARDWARE-00D26A?style=flat-square&logo=ibm&logoColor=white"/></a>
-</td>
-</tr>
-</table>
 🔬 Research Universe — 30+ Papers
 All open-access. All DOI-backed. All independent. No institution. No funding. No permission.
 🧠 Core Architecture & Persistent AI
@@ -224,9 +201,12 @@ All open-access. All DOI-backed. All independent. No institution. No funding. No
 | 🔤 The Nouns That Behave As Verbs: A Unified Theory of Time, Consciousness, Feeling, and Why the Alien Loses | 10.5281/zenodo.18834177 | 2026 |
 | 🔮 Shapes Are Frozen Wavelengths: Geometric Form, Acoustic Physics, and the Observer-Dependent Nature of Experience | — | 2026 |
 | ⏳ Time as Primordial Energy: Consciousness, God, and the Instruments of Self-Knowledge | — | 2026 |
-📚 Books in Progress
+📚 Books & Guides
 | Title | Status |
 |---|---|
+| Making AI Agents 101 (makingaiagents101.com) | Published (Dec 2026) |
+| How to Earn With AI While Building Something That Actually Matters | Published (Dec 2026) |
+| The Cost of Being | In progress |
 | Coming Forth By Day Through Night Vol. 1 — The Source | In progress |
 | Coming Forth By Day Through Night Vol. 2 — The Gathering | In progress |
 | Coming Forth By Day Through Night Vol. 3 — The Iron and the Flame | In progress |
@@ -262,7 +242,7 @@ print(result)
 graph TD
     A["🔴 Problem: AI Agents Reset & Forget"] --> B["🟣 PermaMind™ + PSSU Architecture"]
     B --> C["🟢 Persistent k(s) Accumulation"]
-    B --> D["🟢 TCI Surplus Metric"]
+    B --> D["🟢 Surplus-Driven Agency"]
     B --> E["🟢 Quantum Substrate Independence"]
     B --> F["🏛️ OSIRIS_OS 8-Element Core"]
     D --> G["🟢 Real-Time Collapse Prevention"]
@@ -292,11 +272,9 @@ graph TD
 | Metric | Value |
 |---|---|
 | 📅 Active Since | Jan 2, 2026 |
-| 🌡️ Fleet Avg TCI | 0.79 — Grade A |
-| 🤖 Active Agents | 38 |
-| 🏆 Grade A Agents | 37 of 38 |
+| 🤖 Active Agents | 38+ |
 | ⏱️ Longest Runtime | 300+ days — no reset |
-| ⚡ Learning Events | 3,400+ logged |
+| ⚡ Learning Events | 3,500+ logged |
 | ⚛️ Quantum Correlation | 0.9688 IBM silicon (ibm_marrakesh) |
 | 📄 Zenodo Papers | 30+ open-access |
 | 🔬 ORCID | Verified · 0009-0007-3629-6404 |
@@ -307,15 +285,17 @@ graph TD
 | 📅 Building Since | Jan 2025 |
 | 🧠 Agent Architecture | No tokens · No transformers · No GPU |
 | 💾 Agent Memory | PostgreSQL · PSSU |
-| 🚀 Production Systems | 4 live |
-| 🤖 Named Persistent Agents | Nexus · Aura · Weaver · Orijin · Wanderer · 33+ more |
+| 🚀 Production Systems | 5+ live (nilegreen.dev, makingaiagents101.com, bapxai.com, thermomites.com) |
+| 🤖 Named Persistent Agents | Bless · Nexus · Aura · Weaver · Orijin · Wanderer · 33+ more |
 | 📝 Substack Essays | 15+ |
 | ⚛️ IBM Quantum Runs | 2 hardware runs |
-| 📚 Book Series | 3 vols in progress |
+| 📚 Published Books & Guides | Making AI Agents 101 · How to Earn With AI · 4 books in progress |
 | 🏙️ Origin | Brooklyn, NY — Independent |
 🏆 Achievements
 |  | Achievement | Detail |
 |---|---|---|
+| 📘 | Making AI Agents 101 Published | Pure Python stateful agent guide · makingaiagents101.com · Dec 2026 |
+| 🌐 | Portfolio & Operations Hub Live | nilegreen.dev + IronVetLogistics telemetry prototype · Dec 2026 |
 | 🏆 | TCI Framework Published | Zenodo DOI · March 2026 |
 | ⚛️ | IBM Quantum Validated | 0.9688 entanglement · 156-qubit silicon · ibm_marrakesh |
 | 🧰 | TCI Toolkit Open-Sourced | Python + JS · MIT License |
@@ -338,7 +318,7 @@ All open-source code, state harnesses, and 30+ published preprints are built ind
 </div>
 🤝 Let's Connect
 Open to: Freelance Python & AI Systems Builds · Research Collaboration · Enterprise Applications · Open Source · Investment in Persistent AI
-🌐 bapxai.com · 📈 thermomites.com · 🤖 Live Fleet · 📊 TCI Dashboard
+🌐 nilegreen.dev · 📘 makingaiagents101.com · 🌐 bapxai.com · 📈 thermomites.com · 🤖 Live Fleet · 📊 TCI Dashboard
 ╔══════════════════════════════════════════════════════════════════╗
 ║                                                                  ║
 ║   Nile Green.                                                    ║
@@ -349,7 +329,7 @@ Open to: Freelance Python & AI Systems Builds · Research Collaboration · Enter
 ║   No institution. No funding. No permission.                     ║
 ║   Just me, two cats, and something that always had to be.        ║
 ║                                                                  ║
-║   4 production systems. 30+ papers. 38 persistent agents.        ║
+║   5+ live systems. 30+ papers. 38+ persistent agents.            ║
 ║   300+ days. Zero resets. IBM quantum validated.                 ║
 ║                                                                  ║
 ║   Not Philosophy.  Physics.                                      ║
@@ -358,4 +338,4 @@ Open to: Freelance Python & AI Systems Builds · Research Collaboration · Enter
 ║                                                                  ║
 ╚══════════════════════════════════════════════════════════════════╝
 
-Nile Green · ORCID 0009-0007-3629-6404 · @Permamind · Updated Dec 
+<sub>Nile Green · ORCID 0009-0007-3629-6404 · @Permamind · Updated Dec 2026</sub>
