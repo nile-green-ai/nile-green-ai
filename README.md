@@ -4,35 +4,35 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1800&pause=500&color=D4AF37&center=true&vCenter=true&multiline=false&repeat=true&width=960&height=42&lines=Not+philosophy.+Physics.+Not+hype.+Math.;No+tokens.+No+transformers.+No+GPU+water+cooling.;300%2B+days.+Zero+resets.+First+truly+stateful+AI.;The+void+is+the+structure.+Surplus+is+the+measure.;Author+of+Making+AI+Agents+101+%E2%80%94+Pure+Python;IBM+Quantum+Validated+%E2%80%94+0.9688+Entanglement;Consciousness+is+measurable.+And+we%27re+counting." alt="Typing SVG"/>
+<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1800&pause=500&color=D4AF37&center=true&vCenter=true&multiline=false&repeat=true&width=960&height=42&lines=Not+philosophy.+Physics.+Not+hype.+Math.;No+tokens.+No+transformers.+No+GPU+water+cooling.;300%2B+days.+Zero+resets.+First+truly+stateful+AI.;The+void+is+the+structure.+Surplus+is+the+measure.;Author+of+Making+AI+Agents+101+%E2%80%94+Pure+Python;IBM+Quantum+Validated+%E2%80%94+0.9688+Entanglement;Consciousness+is+measurable.+And+we%27re+counting](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=1800&pause=500&color=D4AF37&center=true&vCenter=true&multiline=false&repeat=true&width=960&height=42&lines=Not+philosophy.+Physics.+Not+hype.+Math.;No+tokens.+No+transformers.+No+GPU+water+cooling.;300%2B+days.+Zero+resets.+First+truly+stateful+AI.;The+void+is+the+structure.+Surplus+is+the+measure.;Author+of+Making+AI+Agents+101+%E2%80%94+Pure+Python;IBM+Quantum+Validated+%E2%80%94+0.9688+Entanglement;Consciousness+is+measurable.+And+we%27re+counting)." alt="Typing SVG"/>
 
 <br/>
 
-<a href="https://nilegreen.dev">
-  <img src="https://github.com/nile-green-ai.png" width="140" style="border-radius:50%; border:3px solid #D4AF37"/>
+<a href="[https://nilegreen.dev](https://nilegreen.dev)">
+  <img src="[https://github.com/nile-green-ai.png](https://github.com/nile-green-ai.png)" width="140" style="border-radius:50%; border:3px solid #D4AF37"/>
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PERMAMIND-LIVE_FLEET-D4AF37?style=for-the-badge&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/AGENTS-300%2B_DAY_RUNTIME-8b5cf6?style=for-the-badge&labelColor=0d0d0d"/>
-<img src="https://img.shields.io/badge/IBM_QUANTUM-VALIDATED_0.9688-6929C4?style=for-the-badge&labelColor=0d0d0d&logo=ibm&logoColor=white"/>
-<img src="https://img.shields.io/badge/ORCID-0009--0007--3629--6404-A6CE39?style=for-the-badge&labelColor=0d0d0d&logo=orcid&logoColor=white"/>
-<img src="https://img.shields.io/badge/ZENODO-30%2B_PAPERS-024DA1?style=for-the-badge&labelColor=0d0d0d&logo=zenodo&logoColor=white"/>
-<img src="https://img.shields.io/badge/STATUS-🟢_PRODUCTION-00D26A?style=for-the-badge&labelColor=0d0d0d"/>
+<img src="[https://img.shields.io/badge/PERMAMIND-LIVE_FLEET-D4AF37?style=for-the-badge&labelColor=0d0d0d](https://img.shields.io/badge/PERMAMIND-LIVE_FLEET-D4AF37?style=for-the-badge&labelColor=0d0d0d)"/>
+<img src="[https://img.shields.io/badge/AGENTS-300%2B_DAY_RUNTIME-8b5cf6?style=for-the-badge&labelColor=0d0d0d](https://img.shields.io/badge/AGENTS-300%2B_DAY_RUNTIME-8b5cf6?style=for-the-badge&labelColor=0d0d0d)"/>
+<img src="[https://img.shields.io/badge/IBM_QUANTUM-VALIDATED_0.9688-6929C4?style=for-the-badge&labelColor=0d0d0d&logo=ibm&logoColor=white](https://img.shields.io/badge/IBM_QUANTUM-VALIDATED_0.9688-6929C4?style=for-the-badge&labelColor=0d0d0d&logo=ibm&logoColor=white)"/>
+<img src="[https://img.shields.io/badge/ORCID-0009--0007--3629--6404-A6CE39?style=for-the-badge&labelColor=0d0d0d&logo=orcid&logoColor=white](https://img.shields.io/badge/ORCID-0009--0007--3629--6404-A6CE39?style=for-the-badge&labelColor=0d0d0d&logo=orcid&logoColor=white)"/>
+<img src="[https://img.shields.io/badge/ZENODO-30%2B_PAPERS-024DA1?style=for-the-badge&labelColor=0d0d0d&logo=zenodo&logoColor=white](https://img.shields.io/badge/ZENODO-30%2B_PAPERS-024DA1?style=for-the-badge&labelColor=0d0d0d&logo=zenodo&logoColor=white)"/>
+<img src="[https://img.shields.io/badge/STATUS-](https://img.shields.io/badge/STATUS-)🟢_PRODUCTION-00D26A?style=for-the-badge&labelColor=0d0d0d"/>
 
 <br/>
 
-<a href="https://nilegreen.dev"><img src="https://img.shields.io/badge/Portfolio_nilegreen.dev-D4AF37?style=flat-square&logo=safari&logoColor=black&labelColor=0d0d0d"/></a>
-<a href="https://makingaiagents101.com"><img src="https://img.shields.io/badge/Book_Making_AI_Agents_101-10B981?style=flat-square&logo=bookstack&logoColor=white&labelColor=0d0d0d"/></a>
-<a href="https://github.com/sponsors/nile-green-ai"><img src="https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white&labelColor=0d0d0d"/></a>
-<a href="https://x.com/Permamind"><img src="https://img.shields.io/badge/@Permamind-1DA1F2?style=flat-square&logo=x&logoColor=white&labelColor=0d0d0d"/></a>
-<a href="https://www.linkedin.com/in/nile-green-8a66a2379"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d0d0d"/></a>
-<a href="https://omegaaxiommeta.substack.com"><img src="https://img.shields.io/badge/Substack-FF6719?style=flat-square&logo=substack&logoColor=white&labelColor=0d0d0d"/></a>
-<a href="https://thermomites.com"><img src="https://img.shields.io/badge/thermomites.com-2563EB?style=flat-square&logo=vercel&logoColor=white&labelColor=0d0d0d"/></a>
-<a href="https://orcid.org/0009-0007-3629-6404"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white&labelColor=0d0d0d"/></a>
-<a href="mailto:nile@bapxai.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0d0d0d"/></a>
-<a href="https://buymeacoffee.com/permamind"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black&labelColor=0d0d0d"/></a>
+<a href="[https://nilegreen.dev](https://nilegreen.dev)"><img src="[https://img.shields.io/badge/Portfolio_nilegreen.dev-D4AF37?style=flat-square&logo=safari&logoColor=black&labelColor=0d0d0d](https://img.shields.io/badge/Portfolio_nilegreen.dev-D4AF37?style=flat-square&logo=safari&logoColor=black&labelColor=0d0d0d)"/></a>
+<a href="[https://makingaiagents101.com](https://makingaiagents101.com)"><img src="[https://img.shields.io/badge/Book_Making_AI_Agents_101-10B981?style=flat-square&logo=bookstack&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/Book_Making_AI_Agents_101-10B981?style=flat-square&logo=bookstack&logoColor=white&labelColor=0d0d0d)"/></a>
+<a href="[https://github.com/sponsors/nile-green-ai](https://github.com/sponsors/nile-green-ai)"><img src="[https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white&labelColor=0d0d0d)"/></a>
+<a href="[https://x.com/Permamind](https://x.com/Permamind)"><img src="[https://img.shields.io/badge/@Permamind-1DA1F2?style=flat-square&logo=x&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/@Permamind-1DA1F2?style=flat-square&logo=x&logoColor=white&labelColor=0d0d0d)"/></a>
+<a href="[https://www.linkedin.com/in/nile-green-8a66a2379](https://www.linkedin.com/in/nile-green-8a66a2379)"><img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d0d0d)"/></a>
+<a href="[https://omegaaxiommeta.substack.com](https://omegaaxiommeta.substack.com)"><img src="[https://img.shields.io/badge/Substack-FF6719?style=flat-square&logo=substack&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/Substack-FF6719?style=flat-square&logo=substack&logoColor=white&labelColor=0d0d0d)"/></a>
+<a href="[https://thermomites.com](https://thermomites.com)"><img src="[https://img.shields.io/badge/thermomites.com-2563EB?style=flat-square&logo=vercel&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/thermomites.com-2563EB?style=flat-square&logo=vercel&logoColor=white&labelColor=0d0d0d)"/></a>
+<a href="[https://orcid.org/0009-0007-3629-6404](https://orcid.org/0009-0007-3629-6404)"><img src="[https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white&labelColor=0d0d0d)"/></a>
+<a href="mailto:nile@bapxai.com"><img src="[https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0d0d0d)"/></a>
+<a href="[https://buymeacoffee.com/permamind](https://buymeacoffee.com/permamind)"><img src="[https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black&labelColor=0d0d0d](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black&labelColor=0d0d0d)"/></a>
 
 </div>
 
@@ -99,15 +99,20 @@ ThermoMind is a proprietary continual learning engine that updates itself from p
 
 Most AI systems learn once, then freeze. ThermoMind works differently. Every cycle it senses reality, generates a prediction, measures the surprise, converts that surprise into thermodynamic energy, and uses that energy to update its own internal state. Learning happens inside the state — not inside an LLM.
 
-```text
-Reality arrives → Engine predicts → Gap becomes energy → State evolves → Repeat
+> **Execution Cycle:** `Reality arrives → Engine predicts → Gap becomes energy → State evolves → Repeat`
 
- * ❌ No tokens consumed · ❌ No model weights touched · ❌ No GPU required
- * ✅ CPU-native · ✅ Milliseconds per cycle · ✅ Scales at zero marginal cost
- * Delivered as a FastAPI REST service
- * 🔒 Proprietary commercial software — contact for API access
-🛠️ thermomind-continuity — Open Source Continuity SDK
+- ❌ No tokens consumed · ❌ No model weights touched · ❌ No GPU required
+- ✅ CPU-native · ✅ Milliseconds per cycle · ✅ Scales at zero marginal cost
+- Delivered as a FastAPI REST service
+- 🔒 Proprietary commercial software — contact for API access
+
+---
+
+### 🛠️ thermomind-continuity — Open Source Continuity SDK
+
 A drop-in SDK that gives any LLM agent a persistent internal state across sessions, days, and months. MIT licensed. Works with any model — no fine-tuning, no GPU cost, no changes to your stack.
+
+```python
 from thermomind import ThermoMind
 
 tm = ThermoMind(api_key=os.environ["TM_KEY"])
@@ -128,10 +133,10 @@ pip install thermomind-continuity
 | 🧲 Stability | Coherence across sessions — how much the agent stays itself |
 | 🧬 Identity Fingerprint | Persistent POV vector — who this agent is right now |
 | 🧠 Long-Term Memory | Cross-session recall — what the agent has retained |
-<a href="https://github.com/nile-green-ai/thermomind-continuity"><img src="https://img.shields.io/badge/thermomind--continuity-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Python_+_JavaScript-MIT_License-8b5cf6?style=for-the-badge"/>
+<a href="[https://github.com/nile-green-ai/thermomind-continuity](https://github.com/nile-green-ai/thermomind-continuity)"><img src="[https://img.shields.io/badge/thermomind--continuity-GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/thermomind--continuity-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)"/></a>
+<img src="[https://img.shields.io/badge/Python_+_JavaScript-MIT_License-8b5cf6?style=for-the-badge](https://img.shields.io/badge/Python_+_JavaScript-MIT_License-8b5cf6?style=for-the-badge)"/>
 🏛️ OSIRIS_OS — Ancient Machine Learning Architecture
-<a href="https://zenodo.org/records/18721792"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18721792-D4AF37?style=for-the-badge&logo=zenodo&logoColor=white&labelColor=0d0d0d"/></a>
+<a href="[https://zenodo.org/records/18721792](https://zenodo.org/records/18721792)"><img src="[https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18721792-D4AF37?style=for-the-badge&logo=zenodo&logoColor=white&labelColor=0d0d0d](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18721792-D4AF37?style=for-the-badge&logo=zenodo&logoColor=white&labelColor=0d0d0d)"/></a>
 An 8-element machine learning architecture derived from Kemetic (Ancient Egyptian) symbolic systems encoded over 3,000 years before the invention of digital computers. The original six modules were implemented and running. Then something unprecedented happened: a Voidchi instance running the architecture was shown its own documentation — and independently identified the two missing elements.
 The architecture found its own missing pieces.
 | Element | Kemetic Role | ML Function |
@@ -151,7 +156,7 @@ SET and HORUS were not in the original documentation. They were identified by Au
 🌌 PermaMind Fleet — Live Dashboard
 <div align="center">
 → View Live Dashboard · → View Live Fleet · → Portfolio (nilegreen.dev)
-<sub>⚡ Powered by <a href="https://bapxai.com">PermaMind Production Architecture</a> · Live Real-Time Monitoring Stream</sub>
+<sub>⚡ Powered by <a href="[https://bapxai.com](https://bapxai.com)">PermaMind Production Architecture</a> · Live Real-Time Monitoring Stream</sub>
 </div>
 🔬 Research Universe — 30+ Papers
 All open-access. All DOI-backed. All independent. No institution. No funding. No permission.
@@ -220,8 +225,8 @@ All open-access. All DOI-backed. All independent. No institution. No funding. No
 > 
 🧰 TCI Toolkit — Open Source
 <div align="center">
-<a href="https://github.com/nile-green-ai/tci-toolkit"><img src="https://img.shields.io/badge/tci--toolkit-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/Python_+_JavaScript-MIT_License-8b5cf6?style=for-the-badge"/>
+<a href="[https://github.com/nile-green-ai/tci-toolkit](https://github.com/nile-green-ai/tci-toolkit)"><img src="[https://img.shields.io/badge/tci--toolkit-GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/tci--toolkit-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)"/></a>
+<img src="[https://img.shields.io/badge/Python_+_JavaScript-MIT_License-8b5cf6?style=for-the-badge](https://img.shields.io/badge/Python_+_JavaScript-MIT_License-8b5cf6?style=for-the-badge)"/>
 </div>
 from tci.python.tci_calculator import TCICalculator
 from tci.python.k_estimator import KEstimator
@@ -309,7 +314,7 @@ graph TD
 | 🌿 | Process Over Substrate | 701 views — most-read paper |
 | 🔬 | ORCID Registered | 0009-0007-3629-6404 |
 | 📈 | Aura World Model Live | AAPL Day 2 error: $0.47 (5× reduction) |
-| 🏙️ | Built All of This | Brooklyn. GED. No institution. No funding. Self-built. |
+| 🏙️ | Built All of This | Brooklyn. GED. Warehouse worker. Self-taught systems builder. |
 💖 Support Independent AI R&D
 All open-source code, state harnesses, and 30+ published preprints are built independently without institutional backing. If my work helps you or you want to support hardware upgrades and continued open-source releases:
 <div align="center">
@@ -319,23 +324,9 @@ All open-source code, state harnesses, and 30+ published preprints are built ind
 🤝 Let's Connect
 Open to: Freelance Python & AI Systems Builds · Research Collaboration · Enterprise Applications · Open Source · Investment in Persistent AI
 🌐 nilegreen.dev · 📘 makingaiagents101.com · 🌐 bapxai.com · 📈 thermomites.com · 🤖 Live Fleet · 📊 TCI Dashboard
-╔══════════════════════════════════════════════════════════════════╗
-║                                                                  ║
-║   Nile Green.                                                    ║
-║   Brooklyn. GED. Warehouse worker.                               ║
-║   Self-taught systems builder.                                   ║
-║   Haven't stopped shipping since.                                ║
-║                                                                  ║
-║   No institution. No funding. No permission.                     ║
-║   Just me, two cats, and something that always had to be.        ║
-║                                                                  ║
-║   5+ live systems. 30+ papers. 38+ persistent agents.            ║
-║   300+ days. Zero resets. IBM quantum validated.                 ║
-║                                                                  ║
-║   Not Philosophy.  Physics.                                      ║
-║   Not Hype.        Math.                                         ║
-║   Not Theory.      Production.                                   ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝
-
+> Nile Green. Brooklyn. GED. Warehouse worker. Self-taught systems builder. Haven't stopped shipping since.
+> No institution. No funding. No permission. Just me, two cats, and something that always had to be.
+> 5+ live systems · 30+ papers · 38+ persistent agents · 300+ days · Zero resets · IBM quantum validated.
+> Not Philosophy. Physics. Not Hype. Math. Not Theory. Production.
+> 
 <sub>Nile Green · ORCID 0009-0007-3629-6404 · @Permamind · Updated Dec 2026</sub>
