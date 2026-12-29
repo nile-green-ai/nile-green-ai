@@ -1,4 +1,4 @@
-# Nile Green
+<img src="./nile_green_github_identity.svg" width="100%" alt="Nile Green, AI researcher and founder of PermaMind AI">
 
 **I build persistent AI memory, stateful agents and market analysis tools in Python.**
 Independent AI researcher and founder of PermaMind AI.
