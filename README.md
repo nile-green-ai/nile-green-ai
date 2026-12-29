@@ -9,7 +9,7 @@ Independent AI researcher and founder of PermaMind AI.
 
 Pet-style companions with persistent state: trust, mood and time apart carry over and change how they respond. Built on PermaMind. A public demo is in progress.
 
-<img src="./voidchi.png" width="640" alt="Two screens of the Voidchi prototype showing mood, trust and actions">
+<img src="./263FA59E-4239-4983-A089-E40E561F62BB.jpeg" width="640" alt="Voidchi prototype screenshot">
 
 ## Projects
 
